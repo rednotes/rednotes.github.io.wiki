@@ -11,3 +11,4 @@
 * movement
   * buffers
   * text
+* read
