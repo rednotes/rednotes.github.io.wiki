@@ -11,4 +11,6 @@
 * movement
   * buffers
   * text
-* read
+* :read 
+* comments
+* indent
