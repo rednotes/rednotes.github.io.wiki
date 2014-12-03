@@ -8,4 +8,6 @@
 * t/f
 * surround/text-objects
 * #/mark
-* 
+* movement
+  * buffers
+  * text
